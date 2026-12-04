@@ -1,18 +1,27 @@
-
 <!DOCTYPE html>
 <html lang="ja">
-<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Minecraft × English | Two-Dimensional Learning</title>
-</head>
+<head>
+  <meta charset="UTF-8">
+  <title>Read Button Test</title>
 
+  <style>
+    .text {
+      display: none;
+    }
+
+    .text.active {
+      display: block;
+    }
+  </style>
+</head>
 <body>
 
   <header>
     <h1>Minecraft × English</h1>
-    <p>Two-Dimensional Learning System</p>
-    <p>
+    <p><b>Two-Dimensional Learning System</b></br>
       マイクラ・プログラミングと英会話を組み合わせた
       個別最適化型の学習システム
     </p>
@@ -81,34 +90,8 @@
     <hr>
 
     <section>
-      <h2>03. Individual Learning Combinations</h2>
 
-      <p>
-        2つの学習コースは、それぞれ独立して進みます。
-        そのため、英語が得意な生徒も、マイクラが得意な生徒も、
-        自分に合ったレベルから学習できます。
-      </p>
-
-      <table border="1" cellpadding="8">
-        <thead>
-          <tr>
-            <th>Minecraft</th>
-            <th>English</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>M1</td><td>E1 / E2 / E3</td></tr>
-          <tr><td>M2</td><td>E1 / E2 / E3</td></tr>
-          <tr><td>M3</td><td>E1 / E2 / E3</td></tr>
-        </tbody>
-      </table>
-
-      <p>3 × 3 = 9 possible learning combinations</p>
-    </section>
-
-    <hr>
-
-    <section>
+      
       <h2>04. E1 – 英会話導入</h2>
       <h3>MCE English Starter Kit</h3>
 
@@ -120,7 +103,7 @@
         マインクラフトの世界で、数字・アルファベット・色・
         アイテムなど、英語の基礎を楽しく学びます。
       </p>
-
+  <div class="text">
       <h3>Unit 01 – Numbers</h3>
       <p>数字を覚えよう</p>
 
@@ -176,6 +159,9 @@
         ※ E1 Starter Kit は全48レッスンを予定しています。
         上記は最初の12レッスンです。
       </p>
+
+
+  </div>
     </section>
 
     <hr>
@@ -207,6 +193,24 @@
     <p>Minecraft × English</p>
     <p>Learn. Explore. Create.</p>
   </footer>
+  
+  
+  
+<script>
+document.querySelectorAll(".read-btn").forEach((btn) => {
 
+  btn.addEventListener("click", function () {
+
+    const text = btn.previousElementSibling;
+
+    text.classList.toggle("active");
+
+    btn.innerText =
+      text.classList.contains("active") ? "閉じる" : "詳細を見る";
+
+  });
+
+});
+  </script>
 </body>
 </html>
