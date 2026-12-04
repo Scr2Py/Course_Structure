@@ -1,16 +1,41 @@
 <!DOCTYPE html>
-<head>
 <html lang="ja">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Minecraft × English | Two-Dimensional Learning</title>
   <style>
+    body {
+      font-family: system-ui, -apple-system, "Hiragino Sans", "Meiryo", sans-serif;
+      line-height: 1.6;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #f5f5f5;
+    }
     .text {
       display: none;
+      margin-top: 12px;
     }
-
     .text.active {
       display: block;
+    }
+    .read-btn {
+      margin-top: 8px;
+      padding: 6px 14px;
+      cursor: pointer;
     }
   </style>
 </head>
@@ -18,36 +43,35 @@
 
   <header>
     <h1>Minecraft × English</h1>
-    <p><b>Two-Dimensional Learning System</b></br>
-      マイクラ・プログラミングと英会話を組み合わせた
-      個別最適化型の学習システム
+    <p><strong>Two-Dimensional Learning System</strong><br>
+      マイクラ・プログラミングと英会話を組み合わせた個別最適化型の学習システム
     </p>
   </header>
 
   <hr>
 
   <main>
-
     <section>
       <h2>Two-Dimensional Learning System</h2>
-
       <p>
         一人ひとりのマイクラ・プログラミング能力と英語力に合わせて、
         それぞれの教材・カリキュラムを組み合わせる学習システムです。
       </p>
-
       <ul>
         <li>Two independent learning tracks</li>
         <li>Three proficiency levels per track</li>
         <li>Individual curriculum combinations</li>
         <li>One shared World in Minecraft</li>
         <li>48 Lessons | 4 Units × 12 Lessons</li>
-        <li>Games (https://learn-english-with-minecraft.blogspot.com/ | https://www.blogger.com/blog/posts/7434633541486660942?hl=en)</li>
+        <li>
+          Games:
+          <a href="https://learn-english-with-minecraft.blogspot.com/" target="_blank" rel="noopener noreferrer">
+            Learn English with Minecraft Blog
+          </a>
+        </li>
       </ul>
-
       <p>
-        マイクラ・プログラミングと英会話は、それぞれ独立した
-        2つの学習コースです。
+        マイクラ・プログラミングと英会話は、それぞれ独立した2つの学習コースです。
         生徒一人ひとりのレベルに合わせて組み合わせます。
       </p>
     </section>
@@ -87,90 +111,128 @@
     <hr>
 
     <section>
-
-      
-      <h2>04. E1 – 英会話導入</h2>
+      <h2>03. E1 – 英会話導入</h2>
       <h3>MCE English Starter Kit</h3>
-
-      <p>
-        48 Lessons | 4 Units × 12 Lessons
-      </p>
-
+      <p>48 Lessons | 4 Units × 12 Lessons</p>
       <p>
         マインクラフトの世界で、数字・アルファベット・色・
         アイテムなど、英語の基礎を楽しく学びます。
       </p>
-      
-  <div class="text">
-      <h3>Unit 01 – Numbers</h3>
-      <p>数字を覚えよう</p>
 
-      <table border="1" cellpadding="8">
-        <thead>
-          <tr>
-            <th>Lesson</th>
-            <th>Topic</th>
-            <th>Main Activity</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>01</td><td>Numbers 1–5</td><td>Count blocks</td></tr>
-          <tr><td>02</td><td>Numbers 6–10</td><td>Build a tower</td></tr>
-          <tr><td>03</td><td>Numbers 11–20</td><td>Collect items</td></tr>
-        </tbody>
-      </table>
+      <div id="e1-details" class="text">
+        <h3>Unit 01 – Numbers (Lessons 01–12)</h3>
+        <p>数字を覚えよう</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson</th>
+              <th>Topic</th>
+              <th>Main Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>01</td><td>Numbers 1–5</td><td>Count blocks</td></tr>
+            <tr><td>02</td><td>Numbers 6–10</td><td>Build a tower</td></tr>
+            <tr><td>03</td><td>Numbers 11–15</td><td>Collect items in chests</td></tr>
+            <tr><td>04</td><td>Numbers 16–20</td><td>Count farm animals</td></tr>
+            <tr><td>05</td><td>Counting Backwards (10–1)</td><td>Launch a minecart</td></tr>
+            <tr><td>06</td><td>Numbers 21–30</td><td>Step-counting parkour</td></tr>
+            <tr><td>07</td><td>Numbers 31–50</td><td>Build a pixel grid</td></tr>
+            <tr><td>08</td><td>Tens (10–100)</td><td>Stack blocks by tens</td></tr>
+            <tr><td>09</td><td>How Many? (Question &amp; Answer)</td><td>Guess the chest count</td></tr>
+            <tr><td>10</td><td>Simple Addition in Minecraft</td><td>Combine block stacks</td></tr>
+            <tr><td>11</td><td>Simple Subtraction in Minecraft</td><td>Mine and count remaining blocks</td></tr>
+            <tr><td>12</td><td>Unit 01 Review: Number Quest</td><td>Complete the Number Castle</td></tr>
+          </tbody>
+        </table>
 
-      <h3>Unit 02 – Alphabet</h3>
-      <p>アルファベットを覚えよう</p>
+        <h3>Unit 02 – Alphabet (Lessons 13–24)</h3>
+        <p>アルファベットを覚えよう</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson</th>
+              <th>Topic</th>
+              <th>Main Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>13</td><td>Alphabet A–D</td><td>Build giant letters A–D</td></tr>
+            <tr><td>14</td><td>Alphabet E–H</td><td>Find hidden letter signs</td></tr>
+            <tr><td>15</td><td>Alphabet I–L</td><td>Match letters to blocks</td></tr>
+            <tr><td>16</td><td>Alphabet M–P</td><td>Alphabet maze run</td></tr>
+            <tr><td>17</td><td>Alphabet Q–T</td><td>Build letters on a wall</td></tr>
+            <tr><td>18</td><td>Alphabet U–Z</td><td>Complete the alphabet bridge</td></tr>
+            <tr><td>19</td><td>Uppercase &amp; Lowercase</td><td>Pair big and small letters</td></tr>
+            <tr><td>20</td><td>Phonics Sounds A–I</td><td>Find items by starting sound</td></tr>
+            <tr><td>21</td><td>Phonics Sounds J–R</td><td>Sort items into letter chests</td></tr>
+            <tr><td>22</td><td>Phonics Sounds S–Z</td><td>Sound scavenger hunt</td></tr>
+            <tr><td>23</td><td>Spelling Your Name</td><td>Build your name in 3D blocks</td></tr>
+            <tr><td>24</td><td>Unit 02 Review: Alphabet Island</td><td>Complete the A–Z obstacle course</td></tr>
+          </tbody>
+        </table>
 
-      <table border="1" cellpadding="8">
-        <tbody>
-          <tr><td>04</td><td>Alphabet A–F</td><td>Build letters</td></tr>
-          <tr><td>05</td><td>Alphabet G–M</td><td>Find letters</td></tr>
-          <tr><td>06</td><td>Alphabet N–Z</td><td>Build your name</td></tr>
-        </tbody>
-      </table>
+        <h3>Unit 03 – Colors (Lessons 25–36)</h3>
+        <p>色を覚えよう</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson</th>
+              <th>Topic</th>
+              <th>Main Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>25</td><td>Primary Colors (Red, Blue, Yellow)</td><td>Find colored wool blocks</td></tr>
+            <tr><td>26</td><td>Secondary Colors (Green, Orange, Purple)</td><td>Craft dyes and dye wool</td></tr>
+            <tr><td>27</td><td>Rainbow Colors</td><td>Build a giant rainbow</td></tr>
+            <tr><td>28</td><td>Black, White, Gray, Brown</td><td>Sort natural stone and wood</td></tr>
+            <tr><td>29</td><td>Pink &amp; Light Blue</td><td>Decorate a flower garden</td></tr>
+            <tr><td>30</td><td>Light &amp; Dark Colors</td><td>Compare terracotta shades</td></tr>
+            <tr><td>31</td><td>What Color Is It?</td><td>Color quiz inside a gallery</td></tr>
+            <tr><td>32</td><td>Color + Block (e.g., Red Wool)</td><td>Follow color building prompts</td></tr>
+            <tr><td>33</td><td>Color Patterns</td><td>Complete repeating tile floors</td></tr>
+            <tr><td>34</td><td>Dyeing Leather Armor</td><td>Create a custom outfit</td></tr>
+            <tr><td>35</td><td>Color Parkour Challenge</td><td>Jump only on called colors</td></tr>
+            <tr><td>36</td><td>Unit 03 Review: Color Pixel Art</td><td>Build a pixel art character</td></tr>
+          </tbody>
+        </table>
 
-      <h3>Unit 03 – Colors</h3>
-      <p>色を覚えよう</p>
+        <h3>Unit 04 – Items (Lessons 37–48)</h3>
+        <p>アイテムを覚えよう</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson</th>
+              <th>Topic</th>
+              <th>Main Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>37</td><td>Basic Blocks (Dirt, Stone, Wood, Sand)</td><td>Gather and name basic blocks</td></tr>
+            <tr><td>38</td><td>Tools (Pickaxe, Axe, Shovel, Sword)</td><td>Craft and equip starter tools</td></tr>
+            <tr><td>39</td><td>Fruits &amp; Vegetables (Apple, Carrot, Potato)</td><td>Harvest a village farm</td></tr>
+            <tr><td>40</td><td>Cooked Food &amp; Treats (Bread, Cake, Cookie)</td><td>Bake food in a kitchen</td></tr>
+            <tr><td>41</td><td>Farm Animals (Cow, Pig, Sheep, Chicken)</td><td>Build pens and feed animals</td></tr>
+            <tr><td>42</td><td>Wild Animals &amp; Pets (Wolf, Cat, Horse, Fox)</td><td>Tame and name a pet</td></tr>
+            <tr><td>43</td><td>Nature &amp; Plants (Tree, Flower, Grass, Water)</td><td>Design a mini park</td></tr>
+            <tr><td>44</td><td>House Furniture (Bed, Door, Chest, Torch)</td><td>Furnish a starter house</td></tr>
+            <tr><td>45</td><td>Ores &amp; Gems (Coal, Iron, Gold, Diamond)</td><td>Mine underground treasures</td></tr>
+            <tr><td>46</td><td>Weather &amp; Time (Sun, Moon, Rain, Snow)</td><td>Explore day and night scenes</td></tr>
+            <tr><td>47</td><td>I Have / I Need (Item Requests)</td><td>Trade items with classmates</td></tr>
+            <tr><td>48</td><td>Unit 04 Review: Starter Kit Graduation Quest</td><td>Complete the 4-Unit World Challenge</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-      <table border="1" cellpadding="8">
-        <tbody>
-          <tr><td>07</td><td>Basic Colors</td><td>Find colored blocks</td></tr>
-          <tr><td>08</td><td>More Colors</td><td>Build a rainbow</td></tr>
-          <tr><td>09</td><td>Color Challenge</td><td>Follow instructions</td></tr>
-        </tbody>
-      </table>
-
-      <h3>Unit 04 – Items</h3>
-      <p>アイテムを覚えよう</p>
-
-      <table border="1" cellpadding="8">
-        <tbody>
-          <tr><td>10</td><td>Blocks & Items</td><td>Identify objects</td></tr>
-          <tr><td>11</td><td>Animals & Food</td><td>Explore and collect</td></tr>
-          <tr><td>12</td><td>Starter Kit Challenge</td><td>Complete a vocabulary quest</td></tr>
-        </tbody>
-      </table>
-
-      <p>
-        ※ E1 Starter Kit は全48レッスンを予定しています。
-        上記は最初の12レッスンです。
-      </p>
-
-
-  </div>
+      <button class="read-btn" aria-expanded="false" aria-controls="e1-details">詳細を見る</button>
     </section>
 
     <hr>
 
     <section>
-      <h2>05. Classroom English</h2>
-
-      <p>
-        最初のレッスンから、マイクラで使える簡単な英語表現も学びます。
-      </p>
-
+      <h2>04. Classroom English</h2>
+      <p>最初のレッスンから、マイクラで使える簡単な英語表現も学びます。</p>
       <ul>
         <li>Hello!</li>
         <li>Let's go!</li>
@@ -183,47 +245,39 @@
       </ul>
     </section>
 
+    <hr>
+
+    <section>
+      <h2>コース紹介</h2>
+      <p id="course-intro-details" class="text">
+        こちらはコースの詳しい説明です。
+        Minecraft Educationを使って、英語とプログラミングを
+        楽しく学習します。
+      </p>
+      <button class="read-btn" aria-expanded="false" aria-controls="course-intro-details">詳細を見る</button>
+
+      <h2>レッスン内容</h2>
+      <p id="lesson-content-details" class="text">
+        レッスンでは、先生と一緒にMinecraftの世界を作ります。
+        英語で質問したり、説明したりしながら、
+        少しずつ英語を使う力を身につけます。
+      </p>
+      <button class="read-btn" aria-expanded="false" aria-controls="lesson-content-details">詳細を見る</button>
+    </section>
   </main>
 
-  <hr>
-
-  <h2>コース紹介</h2>
-
-  <p class="text">
-    こちらはコースの詳しい説明です。
-    Minecraft Educationを使って、英語とプログラミングを
-    楽しく学習します。
-  </p>
-
-  <button class="read-btn">詳細を見る</button>
-
-
-  <h2>レッスン内容</h2>
-
-  <p class="text">
-    レッスンでは、先生と一緒にMinecraftの世界を作ります。
-    英語で質問したり、説明したりしながら、
-    少しずつ英語を使う力を身につけます。
-  </p>
-
-  <button class="read-btn">詳細を見る</button>
-
-
   <script>
-document.querySelectorAll(".read-btn").forEach((btn) => {
+    document.querySelectorAll(".read-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("aria-controls");
+        const text = targetId ? document.getElementById(targetId) : btn.previousElementSibling;
+        if (!text) return;
 
-  btn.addEventListener("click", function () {
-
-    const text = btn.previousElementSibling;
-
-    text.classList.toggle("active");
-
-    btn.innerText =
-      text.classList.contains("active") ? "閉じる" : "詳細を見る";
-
-  });
-
-});
+        const isActive = text.classList.toggle("active");
+        btn.setAttribute("aria-expanded", String(isActive));
+        btn.textContent = isActive ? "閉じる" : "詳細を見る";
+      });
+    });
   </script>
 </body>
 </html>
